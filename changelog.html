@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>blueherd change log</title>
+<meta name="description" content="Everything that has changed in blueherd, release by release, in plain words.">
+<link rel="icon" href="assets/heeler.svg">
+<style>
+  :root { --ink: #142e48; --muted: #536b82; --paper: #f7faff; --panel: #ffffff; --line: #d8e4ef; --blue: #2774b7; --soft: #edf5fc; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+  a { color: var(--blue); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 22px; }
+  header { position: sticky; top: 0; z-index: 5; background: #f7faffee; backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; gap: 14px; height: 60px; }
+  .brand { display: flex; align-items: center; gap: 9px; color: var(--ink); text-decoration: none; font-weight: 800; font-size: 19px; letter-spacing: -0.02em; }
+  .brand img { height: 30px; width: auto; }
+  nav { display: flex; gap: 2px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
+  nav a { flex: none; padding: 6px 9px; border-radius: 8px; color: var(--muted); text-decoration: none; font-size: 13.5px; font-weight: 600; }
+  nav a:hover { background: var(--soft); color: var(--ink); }
+  .top { padding: 58px 0 10px; }
+  .eyebrow { font-size: 12.5px; font-weight: 800; letter-spacing: 0.14em; color: var(--blue); }
+  h1 { margin: 8px 0 10px; font-size: clamp(34px, 6vw, 54px); line-height: 1.05; letter-spacing: -0.035em; }
+  .lead { margin: 0; max-width: 640px; color: var(--muted); font-size: 18px; }
+  .release { margin: 38px 0 0; padding: 26px 28px 22px; background: var(--panel); border: 1px solid var(--line); border-radius: 18px; }
+  .release.coming { border-color: #a8d7ff; background: linear-gradient(180deg, #f0f8ff, #ffffff 160px); }
+  h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 0 0 6px; font-size: 28px; letter-spacing: -0.025em; }
+  .when { font-size: 14.5px; font-weight: 600; letter-spacing: 0; color: var(--muted); }
+  h3 { margin: 22px 0 6px; font-size: 13px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue); }
+  ul { margin: 6px 0 0; padding-left: 20px; }
+  li { margin: 7px 0; }
+  li::marker { color: #9db6cd; }
+  p { margin: 8px 0; color: var(--muted); }
+  strong { font-weight: 700; }
+  code { font: 0.88em ui-monospace, "SF Mono", Menlo, Consolas, monospace; background: var(--soft); padding: 1px 5px; border-radius: 5px; }
+  footer { margin: 56px 0 0; padding: 26px 0 60px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14.5px; }
+  @media (max-width: 560px) { .release { padding: 20px 18px 16px; border-radius: 14px; } nav { display: none; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/heeler.svg" alt="">blueherd</a>
+  <nav aria-label="Releases"><a href="#not-yet-released">Coming next</a><a href="#0-7-0">0.7.0</a><a href="#0-6-0">0.6.0</a><a href="#0-5-1">0.5.1</a><a href="#0-5-0">0.5.0</a><a href="#0-4-0">0.4.0</a><a href="#0-3-0">0.3.0</a><a href="#0-2-0">0.2.0</a><a href="#0-1-0">0.1.0</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="top">
+    <div class="eyebrow">CHANGE LOG</div>
+    <h1>What changed, and when.</h1>
+    <p class="lead">Everything that has changed in blueherd, newest first, in plain words. What is built but not yet released is at the top.</p>
+  </div>
+<section class="release coming" id="not-yet-released"><h2><span class="version">Coming next</span><span class="when">Built, not yet released</span></h2>
+<p>Built since 0.7.0 (November 24 to 30, 2026). It will go out as 0.8.0.</p>
+<h3>New</h3>
+<ul>
+<li><strong>Credentials.</strong> A locked place for API keys, passwords and other secrets, filed under the project they belong to, with the name of the website each is for. Locked with a password of its own, which scrambles everything kept there; a two-factor app (Google Authenticator, Authy, 1Password and the like) can be added as a second lock. Secrets sit behind dots until you press Show or Copy. It locks itself after a few minutes, has a recovery code for a forgotten password or a lost phone, and makes wrong guesses wait. Agents cannot read it.</li>
+<li><strong>To-do.</strong> A list of what to get to, in the left menu with the number still open. Notes are grouped by project. Add one with the <strong>+</strong> from anywhere, or with the <strong>To-do</strong> button on any reply from an agent, which keeps a link back to that chat.</li>
+<li><strong>Your account.</strong> Sign in on any computer and your conversations from every one of them appear on all of them, each labeled with the device it lives on. A page for phones and other browsers reads them too. Conversations are locked on your own device before they leave, so the service that stores them cannot read them. Includes a recovery code, a list of your devices with "sign it out", and deleting the account. (The account service still has to be put on the internet before this works away from one computer.)</li>
+<li><strong>Schedules, rebuilt.</strong> Pick the days, the time, and whether it repeats through the day. Each schedule has its own permission: ask first, the run of its project, or run in the sandbox. Each shows what happened last time (what the agent said, how long, the cost, which files changed) and tells you once when it ends. A run missed while the computer was asleep is made up for. <strong>Run now</strong> runs one on the spot. Schedules is in the left menu.</li>
+<li><strong>The Linux sandbox.</strong> A whole Linux computer in a window, with blueherd inside it, so agents there cannot touch your real computer. Projects can be sent in, their changes looked at, and brought back.</li>
+<li><strong>Ask your history.</strong> Ask a question of everything you and your agents have ever said, and get an answer with the conversations it came from.</li>
+<li><strong>Undo a turn.</strong> A snapshot is taken before every turn; one button puts the project back as it was. Also "go back in time" on the Changes page.</li>
+<li><strong>A second opinion.</strong> A second AI looks over what an agent changed and says what it thinks.</li>
+<li><strong>Spending caps.</strong> A cap per day or per project; agents stop when it is reached.</li>
+<li><strong>Talk and listen.</strong> Replies read aloud, a Listen button on any reply, spoken alerts, send by voice, and "Say status".</li>
+<li><strong>Steering.</strong> While an agent is busy you can steer it, stop it and have it do something else, or queue a message for when it finishes.</li>
+<li><strong>Rent a private AI.</strong> Start a machine at DigitalOcean that runs a model only you talk to, and stop it when you are done. (Built; not yet tried against a real account.)</li>
+<li><strong>A welcome for new users</strong>, in six steps: your agents, how approvals work, the look, the editor.</li>
+<li><strong>Add an agent with one click</strong>, at the welcome and later from the Agents page: blueherd runs the agent's own installer and opens its sign-in.</li>
+<li><strong>The team vote.</strong> When no manager can answer, a team can vote on a request. Installing software, database changes and deploys now need a manager by default.</li>
+<li><strong>Windows and Linux versions</strong>, beside the Mac one. Signing for all three is wired and waits on enrollment with Apple and Microsoft.</li>
+<li><strong>Questions.</strong> A page in the left menu, with a count, listing what your agents asked that is still waiting on you: the things they need answered first, and the offers in their newest replies. Each one has <strong>Answer</strong>, <strong>Go to it</strong> and <strong>Dismiss</strong>. The same list sits in a strip just above the message box of each conversation.</li>
+<li><strong>To-do and Questions work together.</strong> Every question has a <strong>To-do</strong> button (on the Questions page, in the strip above the message box, and on the question itself), and a to-do made from a question or from a reply has <strong>Go to it</strong>, which opens the chat at the exact place it came from, and <strong>Answer it</strong> when it is a question. A question already on your to-do list says so.</li>
+<li><strong>Asking outright counts as a question.</strong> "Then tell me two things", with the list under it, is now picked up as one open question, though it has no question mark.</li>
+<li><strong>Answer this question.</strong> Reply to one exact question: the button quotes that question at the top of the message box and waits for your answer underneath, so the agent knows which of its questions you mean. It is on the question you jumped to, in the Questions list, and beside any paragraph of a reply that asks something.</li>
+<li><strong>A way back to the question.</strong> When an agent ends a reply with a reminder like "Still waiting on your answer about…", that line now stands out and is a button: click it and blueherd takes you up to the question it is about and lights it up, with a button to come back down.</li>
+<li><strong>A one-command installer for the account service.</strong> <code>account/deploy/push.sh</code> puts the service on a fresh Ubuntu server and sets everything up: HTTPS that renews itself, a locked-down user, a firewall, automatic security updates and nightly copies of the data. (Written and checked as far as it can be without a server; not yet run on one.)</li>
+<li><strong>In the background.</strong> Settings → Background. <strong>Keep the computer awake while agents work</strong>, so a long job is not cut off when nobody is at the keyboard; it lets the computer sleep again the moment the last agent finishes. <strong>Start blueherd when I log in</strong>, without a window, so schedules run and agents can be started from the first minute. Nothing here leaves your computer.</li>
+<li><strong>A feature breakdown.</strong> <code>docs/features.html</code>: every feature since the first version, with pictures, grouped by area, each marked with the release it arrived in. It can be searched and filtered by release.</li>
+<li><strong>This change log.</strong></li>
+<li><strong>Refresh and import chats.</strong> A Refresh on the lists and on any conversation, and "Import an export" for chats from services that only offer a download.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li><strong>The name is blueherd</strong>, one word, all lowercase. The page with many conversations side by side is <strong>The Herd</strong>, and it is second in the menu.</li>
+<li><strong>OpenAI's usage is asked of OpenAI itself</strong>, live and for free, whenever you open one of its conversations, a project, the Overview or Projects page, every few minutes while one is on screen, and with <strong>Check now</strong> on the usage card. Before, the figure was whatever the last answer happened to record. The card now reads like OpenAI's own usage page: "Usage source: Credits" when the plan's allowance is used up, each limit as a percentage left, and every free limit reset with the date it runs out.</li>
+<li><strong>Updates wait their turn.</strong> Before restarting to update, blueherd looks at what every chat is doing. If any are working it holds off, shows which, and tells you (or restarts by itself) when they have finished.</li>
+<li><strong>Light by day, dark by night.</strong> In Settings → Appearance, "Follow my computer" now takes a theme for day and a theme for night, any of the twenty, and switches between them the moment the computer goes dark or light. "Always the same" keeps one theme whatever the time. Choosing the Soft style sets Lavender by day and Nightfall by night.</li>
+<li><strong>Adding a two-factor app is one click.</strong> An "Add a two-factor app" button sits at the top of Credentials until one is set up; it opens straight to the square code to scan with your phone.</li>
+<li><strong>A close button on the open questions.</strong> The list that opens above the message box has an X in its top right corner, where people look for one. "Hide", Esc and a click elsewhere still close it too.</li>
+<li><strong>Editing a to-do has room.</strong> The box is as tall as the note, with no scrolling inside a small window; drag its corner to make it taller or shorter, or press <strong>Full screen</strong> to give it the whole window (Esc brings it back). In a note of several lines Enter is a new line, and Cmd or Ctrl with Enter saves.</li>
+<li><strong>An icon that says when you are needed.</strong> The Mac menu bar now shows blueherd's own icon, with an orange dot and a number when something is waiting on you, and a list underneath of what it is. On Windows the same icon sits beside the clock and says so in a balloon. "Waiting on you" now counts the questions and jobs agents left you with, not only approvals, in the menu bar, on the Dock icon and in the window's title, and a new question gets its own notification.</li>
+<li><strong>Things to do are told apart from questions.</strong> "Send me the changelog when ready" is something an agent asked you to do, not a question. It is listed as <em>Something to do</em>, with <strong>Add to to-do</strong> as its first button, and it stays until you reply to it or dismiss it.</li>
+<li><strong>The strip above the message box shows this chat's to-dos too</strong>, and it is optional. It now reads like "2 open questions · 1 thing to do · 1 to-do". Two switches in Settings → Conversations turn the questions and the to-dos on or off there, and "Do not show this above my chats" in the strip turns both off. The Questions and To-do pages in the menu are always there.</li>
+<li><strong>The same question is counted once.</strong> blueherd now remembers what each question was about. A follow-up on the same subject, the same question asked again in other words, and every "still waiting on your answer" reminder all belong to the one question, shown in its newest wording with how many times it has come up. Dismissing it dismisses all of them. A question that is neither answered nor brought up again is let go after ten of your messages, so ignoring an agent does not build up a pile.</li>
+<li><strong>One open question at a time.</strong> In the list above the message box, the question you are on is shown in full with its buttons, and the others as one line each; click a line to switch to it.</li>
+<li><strong>Usage is a small ring</strong> in each message box; hover or click for the details.</li>
+<li><strong>Send and Stop are one button</strong>: Stop while the agent works, Send when you have typed something.</li>
+<li><strong>A working line in words</strong> under the conversation: who is working, on what, and for how long.</li>
+<li><strong>A pet can be changed on one chat</strong> from the chat's own page as well as on the Herd, and changing it never changes the model.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Help offered for an "if" ("if it fails again, send me the message") was listed as something you had to answer.</li>
+<li>A to-do made from a reply was cut off after about five hundred characters. It now keeps the whole reply; a long note is folded to its first lines in the list, with "Show all of it".</li>
+<li>The bar that sizes the message box sat above the open-questions strip, and dragging it did nothing while the list of questions was open. The questions are now above the bar, the bar sits right on top of the message box, and the list opens upward over the conversation, so the box can be sized (and typed in) with the list still showing. A click anywhere else, or Esc, closes the list.</li>
+<li>The open-questions strip above the message box stayed as it was after you sent a message, until the agent had finished its whole reply. Dismissing one then made the list catch up all at once, which looked as if every question had been thrown away. It now updates the moment you send.</li>
+<li>A sentence that only quotes a question ("it ends with 'Would you like me to go on?'") was listed as a question.</li>
+<li>"Go to the question" could land one paragraph below the question, when the question itself also said the agent was waiting on your answer.</li>
+<li>"Restart to update" did nothing after the app had been closed and reopened: the old copy kept running underneath and the new one gave way to it. A starting blueherd now takes the place of an older one.</li>
+<li>Choosing a different pet did not show until the chat's mood changed.</li>
+<li>The stop-dictating button looked like the stop-the-agent button, and it was easy to hit the wrong one.</li>
+<li>Dictation stopped working after the rename.</li>
+<li>The Stop button was drawn wrong in the Soft style.</li>
+<li>Schedules made before this version no longer all fire at once after updating.</li>
+</ul>
+</section>
+<section class="release" id="0-7-0"><h2><span class="version">0.7.0</span><span class="when">November 24, 2026</span></h2>
+<ul>
+<li><strong>Private mode.</strong> Private words are swapped for stand-ins before anything reaches an AI, passwords and keys are caught automatically, and private files stay closed to agents.</li>
+<li><strong>Your own AI.</strong> Run every agent on models your company hosts itself: a gateway, Amazon Bedrock, Google Vertex, Microsoft Foundry, or anything that speaks the common interface.</li>
+<li>AI overview, by project.</li>
+<li>A new session can be given a name when you start it.</li>
+<li>A background refresh no longer cancels a page that is slow to load.</li>
+</ul>
+</section>
+<section class="release" id="0-6-0"><h2><span class="version">0.6.0</span><span class="when">November 24, 2026</span></h2>
+<ul>
+<li><strong>blueherd Teams.</strong> A service a company runs itself, with license keys: a policy, three levels of trust, "send to a manager", manager sign-off, and a record of every decision.</li>
+<li><strong>AI overview.</strong> An AI of your choice sums up everything going on and suggests tidy-ups you accept one by one.</li>
+<li><strong>Handover recap.</strong> An AI reads a whole conversation and writes what someone taking it over needs to know.</li>
+<li><strong>OpenCode</strong> joins the agents: history, real costs, live conversations that ask first, and model switching.</li>
+<li><strong>Explain first.</strong> The agent describes its plan and waits for a go-ahead before touching anything.</li>
+<li><strong>A usage meter in every message box</strong>, opening a card with every limit, what is left and when it resets.</li>
+<li><strong>Pets.</strong> Give a conversation its own animal; an animal can stand for a model and effort level.</li>
+<li><strong>Editor choice</strong>: simple, the editor engine, or the full editor, with a first-run welcome.</li>
+<li><strong>New project</strong> from inside blueherd.</li>
+<li>Settings became a pop-up window with groups down the side.</li>
+<li>Approval rules can be written in Settings, cover commands joined together, understand quoted commands, and offer "any command in this project" for scripts.</li>
+<li>Hover over something you asked to see its reply, or ask whether it was done.</li>
+<li>Past tool steps open up to show what ran and what came back.</li>
+<li>OpenAI's agent can show its questions, forms and access requests instead of refusing them.</li>
+<li>blueherd notices its own updates and offers "Restart to update" or "Reload to update".</li>
+<li>Wide monitors are used fully; tables in panes stay readable and scroll sideways.</li>
+<li>The message box grows with your text.</li>
+<li>A pane stops saying "Working" the moment its agent finishes.</li>
+</ul>
+</section>
+<section class="release" id="0-5-1"><h2><span class="version">0.5.1</span><span class="when">November 24, 2026</span></h2>
+<ul>
+<li><strong>Preview.</strong> A live website from the project, or a site running on your computer, in a panel on the right.</li>
+</ul>
+</section>
+<section class="release" id="0-5-0"><h2><span class="version">0.5.0</span><span class="when">November 24, 2026</span></h2>
+<ul>
+<li><strong>Scheduled prompts</strong> and a <strong>daily digest</strong> page.</li>
+<li><strong>Compare</strong> several AIs on the same job, side by side; <strong>hand off</strong> a conversation to another AI.</li>
+<li><strong>Each agent in its own copy of a project</strong>, and a page to <strong>review and undo changes</strong>.</li>
+<li><strong>"Always allow here" rules</strong> for approvals, and answering approvals by voice.</li>
+<li><strong>Send one message to every pane</strong>; alerts for limits and spending, with thresholds you set.</li>
+<li><strong>Your own animal</strong> as the face on the panes; settings now survive a restart.</li>
+<li>Any number of panes from 1 to 32; a compact one-row title bar that can be dragged roomy.</li>
+<li>Find a file anywhere in a project by name.</li>
+</ul>
+</section>
+<section class="release" id="0-4-0"><h2><span class="version">0.4.0</span><span class="when">November 23, 2026</span></h2>
+<ul>
+<li><strong>A second whole look, Soft</strong> (rounded and airy), with its own palettes; Classic stays.</li>
+<li><strong>Search inside any conversation</strong>, with Cmd+F or Ctrl+F.</li>
+<li><strong>Every conversation shows its model</strong>; Claude and OpenAI models can be switched, with effort levels.</li>
+<li><strong>Code suggestions</strong> in the file editor, an image viewer, and themes named for each AI in light and dark.</li>
+<li>A new session can pick a model and browse for its folder.</li>
+<li>Photos show in the chat when pasted; a searchable session picker.</li>
+<li>Dictation uses the Mac's newer speech engine when it is there: more accurate, punctuated, no time limit.</li>
+<li>Panes can be dragged into a new order.</li>
+<li>A renamed project folder can be linked to its new place.</li>
+</ul>
+</section>
+<section class="release" id="0-3-0"><h2><span class="version">0.3.0</span><span class="when">November 23, 2026</span></h2>
+<ul>
+<li><strong>Files.</strong> Browse a project, edit and save text files, open one in VS Code.</li>
+<li><strong>Settings</strong>: color themes, eight fonts and the app's options in one place.</li>
+<li><strong>The menu down the left side</strong> (Settings can move it back to the top).</li>
+<li>Add, paste or drop photos into a message for the agent.</li>
+<li>An agent's work collapses to one line while it runs; answered approvals collapse too.</li>
+<li>Pixel faces for the panes and message bubbles like a phone's.</li>
+<li>Dictation keeps your earlier words when the recognizer starts over.</li>
+</ul>
+</section>
+<section class="release" id="0-2-0"><h2><span class="version">0.2.0</span><span class="when">November 23, 2026</span></h2>
+<ul>
+<li><strong>Peppie</strong>, the pixel-art blue cattle dog, as the logo and app icon.</li>
+<li><strong>A self-contained Mac app.</strong></li>
+<li><strong>Chats</strong> from four services, imported from their data exports, beside <strong>Agents</strong>.</li>
+<li>Up to 32 conversations on screen, all on one live stream; a conversation can be in only one pane.</li>
+<li>The desk companion, PanelPod, in the pitch and the README.</li>
+<li>Square corners everywhere; Terminal and Cyberpunk themes.</li>
+</ul>
+</section>
+<section class="release" id="0-1-0"><h2><span class="version">0.1.0</span><span class="when">November 23, 2026</span></h2>
+<ul>
+<li>The first version: a dashboard on your own computer for AI coding agents. Usage, cost and limits per agent, a daily chart, every session searchable, and four conversations side by side to watch and reply to.</li>
+</ul>
+</section>
+</main>
+<footer><div class="wrap">Last brought up to date November 30, 2026. <a href="index.html">Back to blueherd</a></div></footer>
+</body>
+</html>
