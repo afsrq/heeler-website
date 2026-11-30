@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script defer src="clean-navigation.js?v=1"></script>
 <title>blueherd change log</title>
 <meta name="description" content="Everything that has changed in blueherd, release by release, in plain words.">
 <link rel="icon" href="assets/heeler.svg">
@@ -55,10 +54,19 @@
 <p>Built since 0.8.0.</p>
 <h3>New</h3>
 <ul>
+<li><strong>Managers choose who approves, person by person, and can now switch approvals off for someone.</strong> On a team, each person has one of four settings, named for who gives the answer: <strong>A manager approves</strong> (every change waits for a manager; new people start here), <strong>They approve their own</strong> (they are asked each time and allow or refuse it themselves), <strong>They approve their own, and can vote</strong>, and the new <strong>Auto-approve everything</strong> (nothing is asked; their agents are not held up). Only a manager can change it, and choosing auto-approve asks the manager to confirm first. The team's "Never" list still stops everyone, auto-approve included.</li>
 <li><strong>Share a project with another person.</strong> Everyone has an account of their own, with their own projects, and nothing is seen by anyone else until you share it. In <strong>Settings → Account → Projects you share with other people</strong>, pick a project and add people by the email of their blueherd account. They see that project's chats in their own lists, each labeled with whose it is, and can read them. When they say which folder on their computer is their copy of the project, their chats in it show up for you the same way. Each side can stop at any time: <strong>Take off</strong>, <strong>Leave</strong>, or <strong>Stop sharing</strong>. Shared chats are locked with a key only the people in the project hold, so the account service still cannot read them; a short check code lets two people make sure they added the right account. A project's ⋯ menu has <strong>Share with someone…</strong> as a shortcut. (Like sign-in itself, this needs the account service to be on the internet before it works between two houses.)</li>
 <li><strong>Done, on an open question.</strong> Next to To-do, Answer, Go to it and Dismiss there is now <strong>Done</strong>, for when you have dealt with it. It takes the question off the list, and if that question is on your to-do list it is ticked off there as well. (Dismiss still means "this does not need me" and leaves the to-do list alone.) It is in the open questions above a message box and on the Questions page.</li>
 <li><strong>Up and down through search results.</strong> When you search inside a conversation and it finds more than one message, two arrow buttons appear beside the count. They take you to the match before or the next one, the count says where you are ("2 of 5 messages"), and the message you are on is outlined. Enter and Shift+Enter do the same from the keyboard, and so do the up and down arrow keys. Works in each pane of The Herd and on a conversation's own page.</li>
 <li><strong>How a project publishes is your choice.</strong> In a project's ⋯ menu: <strong>Publishing: ask me first</strong> (as it always was), <strong>do it by itself</strong> (when work is finished the agent pushes it, and makes a release if the project makes them, without asking), or <strong>hold until I say</strong> (nothing is pushed, released or deployed unless your message says to). The agent is told which, and blueherd holds it to it: a push is allowed, asked about or refused accordingly. A forced push always asks.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li><strong>Clearer names on the Team page.</strong> "Supervised", "Standard" and "Trusted" are now "A manager approves", "They approve their own" and "They approve their own, and can vote". Nothing about how they work has changed, and each person's own Team page says which one applies to them and that their manager chose it.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li><strong>A project's publishing choice now takes effect.</strong> "Do it by itself" and "Hold until I say" were being saved and shown but not acted on, so every push was still asked about as before. They now do what they say.</li>
 </ul>
 </section>
 <section class="release" id="0-8-0"><h2><span class="version">0.8.0</span><span class="when">November 30, 2026</span></h2>
