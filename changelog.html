@@ -42,7 +42,7 @@
 <body>
 <header><div class="wrap">
   <a class="brand" href="index.html"><img src="assets/heeler.svg" alt="">blueherd</a>
-  <nav aria-label="Releases"><a href="#not-yet-released">Coming next</a><a href="#0-7-0">0.7.0</a><a href="#0-6-0">0.6.0</a><a href="#0-5-1">0.5.1</a><a href="#0-5-0">0.5.0</a><a href="#0-4-0">0.4.0</a><a href="#0-3-0">0.3.0</a><a href="#0-2-0">0.2.0</a><a href="#0-1-0">0.1.0</a></nav>
+  <nav aria-label="Releases"><a href="#not-yet-released">Coming next</a><a href="#0-8-0">0.8.0</a><a href="#0-7-0">0.7.0</a><a href="#0-6-0">0.6.0</a><a href="#0-5-1">0.5.1</a><a href="#0-5-0">0.5.0</a><a href="#0-4-0">0.4.0</a><a href="#0-3-0">0.3.0</a><a href="#0-2-0">0.2.0</a><a href="#0-1-0">0.1.0</a></nav>
 </div></header>
 <main class="wrap">
   <div class="top">
@@ -51,7 +51,9 @@
     <p class="lead">Everything that has changed in blueherd, newest first, in plain words. What is built but not yet released is at the top.</p>
   </div>
 <section class="release coming" id="not-yet-released"><h2><span class="version">Coming next</span><span class="when">Built, not yet released</span></h2>
-<p>Built since 0.7.0 (November 24 to 30, 2026). It will go out as 0.8.0.</p>
+<p>Nothing yet: everything built so far is in 0.8.0.</p>
+</section>
+<section class="release" id="0-8-0"><h2><span class="version">0.8.0</span><span class="when">November 30, 2026</span></h2>
 <h3>New</h3>
 <ul>
 <li><strong>Credentials.</strong> A locked place for API keys, passwords and other secrets, filed under the project they belong to, with the name of the website each is for. Locked with a password of its own, which scrambles everything kept there; a two-factor app (Google Authenticator, Authy, 1Password and the like) can be added as a second lock. Secrets sit behind dots until you press Show or Copy. It locks itself after a few minutes, has a recovery code for a forgotten password or a lost phone, and makes wrong guesses wait. Agents cannot read it.</li>
@@ -91,6 +93,7 @@
 <li><strong>Adding a two-factor app is one click.</strong> An "Add a two-factor app" button sits at the top of Credentials until one is set up; it opens straight to the square code to scan with your phone.</li>
 <li><strong>A close button on the open questions.</strong> The list that opens above the message box has an X in its top right corner, where people look for one. "Hide", Esc and a click elsewhere still close it too.</li>
 <li><strong>Editing a to-do has room.</strong> The box is as tall as the note, with no scrolling inside a small window; drag its corner to make it taller or shorter, or press <strong>Full screen</strong> to give it the whole window (Esc brings it back). In a note of several lines Enter is a new line, and Cmd or Ctrl with Enter saves.</li>
+<li><strong>A snapshot when you want one.</strong> When an agent asks permission, <strong>Snapshot first</strong> takes a snapshot of the project that second, before you decide; for commands that could be hard to take back (deleting, forcing, database changes) blueherd suggests it. The Changes page has <strong>Take a snapshot now</strong> as well. <strong>Save a backup copy</strong> also writes one ordinary compressed file of the project to a <code>blueherd-backups</code> folder in your home folder. Snapshots you take yourself are marked as yours and kept longer than the automatic ones.</li>
 <li><strong>An icon that says when you are needed.</strong> The Mac menu bar now shows blueherd's own icon, with an orange dot and a number when something is waiting on you, and a list underneath of what it is. On Windows the same icon sits beside the clock and says so in a balloon. "Waiting on you" now counts the questions and jobs agents left you with, not only approvals, in the menu bar, on the Dock icon and in the window's title, and a new question gets its own notification.</li>
 <li><strong>Things to do are told apart from questions.</strong> "Send me the changelog when ready" is something an agent asked you to do, not a question. It is listed as <em>Something to do</em>, with <strong>Add to to-do</strong> as its first button, and it stays until you reply to it or dismiss it.</li>
 <li><strong>The strip above the message box shows this chat's to-dos too</strong>, and it is optional. It now reads like "2 open questions · 1 thing to do · 1 to-do". Two switches in Settings → Conversations turn the questions and the to-dos on or off there, and "Do not show this above my chats" in the strip turns both off. The Questions and To-do pages in the menu are always there.</li>
@@ -103,6 +106,7 @@
 </ul>
 <h3>Fixed</h3>
 <ul>
+<li>A recap such as "Three things are still open with me:" was counted as one more question, and a section headed "The decision I need from you" as a separate question from the one written under it.</li>
 <li>Help offered for an "if" ("if it fails again, send me the message") was listed as something you had to answer.</li>
 <li>A to-do made from a reply was cut off after about five hundred characters. It now keeps the whole reply; a long note is folded to its first lines in the list, with "Show all of it".</li>
 <li>The bar that sizes the message box sat above the open-questions strip, and dragging it did nothing while the list of questions was open. The questions are now above the bar, the bar sits right on top of the message box, and the list opens upward over the conversation, so the box can be sized (and typed in) with the list still showing. A click anywhere else, or Esc, closes the list.</li>
