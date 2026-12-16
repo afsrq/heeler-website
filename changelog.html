@@ -51,7 +51,10 @@
     <p class="lead">Everything that has changed in blueherd, newest first, in plain words. What is built but not yet released is at the top.</p>
   </div>
 <section class="release coming" id="not-yet-released"><h2><span class="version">Coming next</span><span class="when">Built, not yet released</span></h2>
-<p>Nothing yet: everything built so far is in 0.14.0.</p>
+<h3>Fixed</h3>
+<ul>
+<li><strong>Setting up Grok is no longer a guessing game.</strong> Three things went wrong for the first person to try it: - blueherd said Grok was "not installed" on a computer that had the Grok Build app. The app and the command-line program blueherd talks to are two separate things. blueherd now says so: "Its app is on this computer, but not the part blueherd talks to. One click adds it." - After adding it, nothing asked you to sign in. blueherd now opens Grok's sign-in by itself as soon as it is added, and Settings → Agents shows whether Grok is signed in. - Starting a chat then failed with a bare "authentication required". That message now comes with a <strong>Sign in to Grok</strong> button right in the chat. The same button appears for the other agents when they say they are not signed in.</li>
+</ul>
 </section>
 <section class="release" id="0-14-0"><h2><span class="version">0.14.0</span><span class="when">December 15, 2026</span></h2>
 <h3>New</h3>
