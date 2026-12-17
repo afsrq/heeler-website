@@ -55,6 +55,10 @@
 <ul>
 <li><strong>The companion shows what led to a question, and can answer all of them.</strong> A tablet paired in Settings, Companion now gets, with each question, your last message to that agent, the agent's last words about what it is doing, and its reason for the step. It may also answer steps that could be hard to take back, with a warning shown beside them. You decide this for each paired device: it may answer everything, everything but risky steps, or only look.</li>
 </ul>
+<h3>Fixed</h3>
+<ul>
+<li><strong>Hermes could run a risky command without asking you.</strong> Found in our own testing after 0.15.0: Hermes comes set to judge risky commands for itself and run the ones it thinks are safe. It asked before changing a file, but then deleted a file with a command and no question ever reached blueherd. A chat with Hermes now says so plainly above the message box, with one button, <strong>Make Hermes ask me</strong>. With that set, the same test asked first and refusing stopped the command. The button changes Hermes's own setting, so its desktop app follows it too. Until you press it, treat Hermes as an agent that can act without asking.</li>
+</ul>
 </section>
 <section class="release" id="0-15-0"><h2><span class="version">0.15.0</span><span class="when">December 16, 2026</span></h2>
 <h3>New</h3>
