@@ -42,7 +42,7 @@
 <body>
 <header><div class="wrap">
   <a class="brand" href="index.html"><img src="assets/heeler.svg" alt="">blueherd</a>
-  <nav aria-label="Releases"><a href="#not-yet-released">Coming next</a><a href="#0-15-2">0.15.2</a><a href="#0-15-1">0.15.1</a><a href="#0-15-0">0.15.0</a><a href="#0-14-0">0.14.0</a><a href="#0-13-0">0.13.0</a><a href="#0-12-0">0.12.0</a><a href="#0-11-0">0.11.0</a><a href="#0-10-0">0.10.0</a><a href="#0-9-0">0.9.0</a><a href="#0-8-0">0.8.0</a><a href="#0-7-0">0.7.0</a><a href="#0-6-0">0.6.0</a><a href="#0-5-1">0.5.1</a><a href="#0-5-0">0.5.0</a><a href="#0-4-0">0.4.0</a><a href="#0-3-0">0.3.0</a><a href="#0-2-0">0.2.0</a><a href="#0-1-0">0.1.0</a></nav>
+  <nav aria-label="Releases"><a href="#not-yet-released">Coming next</a><a href="#0-15-3">0.15.3</a><a href="#0-15-2">0.15.2</a><a href="#0-15-1">0.15.1</a><a href="#0-15-0">0.15.0</a><a href="#0-14-0">0.14.0</a><a href="#0-13-0">0.13.0</a><a href="#0-12-0">0.12.0</a><a href="#0-11-0">0.11.0</a><a href="#0-10-0">0.10.0</a><a href="#0-9-0">0.9.0</a><a href="#0-8-0">0.8.0</a><a href="#0-7-0">0.7.0</a><a href="#0-6-0">0.6.0</a><a href="#0-5-1">0.5.1</a><a href="#0-5-0">0.5.0</a><a href="#0-4-0">0.4.0</a><a href="#0-3-0">0.3.0</a><a href="#0-2-0">0.2.0</a><a href="#0-1-0">0.1.0</a></nav>
 </div></header>
 <main class="wrap">
   <div class="top">
@@ -51,8 +51,16 @@
     <p class="lead">Everything that has changed in blueherd, newest first, in plain words. What is built but not yet released is at the top.</p>
   </div>
 <section class="release coming" id="not-yet-released"><h2><span class="version">Coming next</span><span class="when">Built, not yet released</span></h2>
+<p>Nothing yet: everything built so far is in 0.15.3.</p>
+</section>
+<section class="release" id="0-15-3"><h2><span class="version">0.15.3</span><span class="when">December 17, 2026</span></h2>
+<h3>New</h3>
+<ul>
+<li><strong>blueherd updates itself.</strong> On a Mac, blueherd now looks for a newer version a minute after it starts and every six hours, downloads it, and has it ready. You no longer download and drag anything. - <strong>Checked four ways before it is kept:</strong> its fingerprint matches the one published with the release, its signature is whole, it was signed by blueherd's maker, and Apple has approved it. A download that fails any one of these is thrown away and you are told why. - <strong>Put in place at a good moment.</strong> The "Restart to update" button you already know appears when a new version is ready. blueherd says whether any agent would be cut off, and can wait until they finish. Then it closes, the new app takes the old one's place, and it opens again. - <strong>Settings has an Updates line:</strong> the version you have, the newest there is, a <strong>Check now</strong> button, and a switch for whether new versions are downloaded by themselves. - Windows and Linux still update by downloading the new version by hand.</li>
+</ul>
 <h3>Fixed</h3>
 <ul>
+<li><strong>The companion could stop showing your chats.</strong> When an agent did something in the same instant the companion asked what was going on, working out the pet's mood could fail and take the whole answer with it. It now counts that as "just now".</li>
 <li><strong>Sliding a message for its time now goes the way a phone does.</strong> In 0.15.2 it went the wrong way: your own message slid to the right and a reply to the left, which pushed part of the message out of sight. Now your message, on the right, slides to the left, a reply, on the left, slides to the right, and the time shows in the room that opens at the edge. Nothing of the message is hidden.</li>
 </ul>
 </section>
