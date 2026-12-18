@@ -19,7 +19,17 @@
   document.querySelectorAll('.tour-step').forEach(b=>b.addEventListener('click',()=>renderTour(b.dataset.tour)));
   if(document.querySelector('#tour-panel')) renderTour('connect');
   const allFeatures = nav?.querySelector('a[href="features.html"]');
+  if (allFeatures && !nav.querySelector('a[href="whats-new.html"]')) allFeatures.insertAdjacentHTML('beforebegin','<a href="whats-new.html">What’s new</a>');
   if (allFeatures && !nav.querySelector('a[href="costs.html"]')) allFeatures.insertAdjacentHTML('beforebegin','<a href="costs.html">Costs</a>');
+
+  const latestMarkup = `<section class="latest-product" id="latest"><div class="wrap"><div class="latest-head"><div><span class="eyebrow">BLUEHERD 0.15.10 · DECEMBER 2026</span><h2>The workspace now remembers, delegates, and carries work forward.</h2></div><p>Blueherd has moved beyond keeping agents together. It now gives a project shared memory, proposes which agent should do each part, lets you keep the best result from Compare, and prevents a provider limit from becoming a dead end.</p></div><div class="latest-grid"><article><span>01 · REMEMBER</span><h3>Project memory every agent can follow.</h3><p>Store decisions, working rules, protected areas, rejected approaches, known problems, facts, and unresolved questions once. Every supported agent receives the same project knowledge.</p></article><article><span>02 · DIRECT</span><h3>Describe the outcome. Review the proposed team.</h3><p>“Suggest who does it” considers agent strengths, available allowance, dependencies, and project memory—then presents an editable plan before anything starts.</p></article><article><span>03 · CHOOSE</span><h3>Compare work, then keep the best one.</h3><p>Inspect each agent’s changed files line by line. Bring the chosen version into the real project only after a snapshot, without committing it automatically.</p></article><article><span>04 · CONTINUE</span><h3>When one agent hits a limit, the work keeps moving.</h3><p>Hand the unfinished turn to the available agent with the most room, including the original request, recent context, changed files, and any unsent message.</p></article></div><div class="latest-actions"><a class="button" href="whats-new.html">Explore the newest capabilities</a><a class="text-link" href="../changelog.html">Read the complete changelog</a></div></div></section>`;
+  if (location.pathname.endsWith('/next/') || location.pathname.endsWith('/next/index.html')) {
+    const tour = document.querySelector('#tour');
+    tour?.insertAdjacentHTML('beforebegin', latestMarkup);
+  }
+  if (location.pathname.endsWith('/next/features.html')) {
+    document.querySelector('main .page-section')?.insertAdjacentHTML('beforebegin', latestMarkup);
+  }
 
   const existingCalculator = document.querySelector('.calculator');
   if (!existingCalculator) {
