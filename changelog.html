@@ -42,7 +42,7 @@
 <body>
 <header><div class="wrap">
   <a class="brand" href="index.html"><img src="assets/heeler.svg" alt="">blueherd</a>
-  <nav aria-label="Releases"><a href="#not-yet-released">Coming next</a><a href="#0-15-7">0.15.7</a><a href="#0-15-6">0.15.6</a><a href="#0-15-5">0.15.5</a><a href="#0-15-4">0.15.4</a><a href="#0-15-3">0.15.3</a><a href="#0-15-2">0.15.2</a><a href="#0-15-1">0.15.1</a><a href="#0-15-0">0.15.0</a><a href="#0-14-0">0.14.0</a><a href="#0-13-0">0.13.0</a><a href="#0-12-0">0.12.0</a><a href="#0-11-0">0.11.0</a><a href="#0-10-0">0.10.0</a><a href="#0-9-0">0.9.0</a><a href="#0-8-0">0.8.0</a><a href="#0-7-0">0.7.0</a><a href="#0-6-0">0.6.0</a><a href="#0-5-1">0.5.1</a><a href="#0-5-0">0.5.0</a><a href="#0-4-0">0.4.0</a><a href="#0-3-0">0.3.0</a><a href="#0-2-0">0.2.0</a><a href="#0-1-0">0.1.0</a></nav>
+  <nav aria-label="Releases"><a href="#not-yet-released">Coming next</a><a href="#0-15-8">0.15.8</a><a href="#0-15-7">0.15.7</a><a href="#0-15-6">0.15.6</a><a href="#0-15-5">0.15.5</a><a href="#0-15-4">0.15.4</a><a href="#0-15-3">0.15.3</a><a href="#0-15-2">0.15.2</a><a href="#0-15-1">0.15.1</a><a href="#0-15-0">0.15.0</a><a href="#0-14-0">0.14.0</a><a href="#0-13-0">0.13.0</a><a href="#0-12-0">0.12.0</a><a href="#0-11-0">0.11.0</a><a href="#0-10-0">0.10.0</a><a href="#0-9-0">0.9.0</a><a href="#0-8-0">0.8.0</a><a href="#0-7-0">0.7.0</a><a href="#0-6-0">0.6.0</a><a href="#0-5-1">0.5.1</a><a href="#0-5-0">0.5.0</a><a href="#0-4-0">0.4.0</a><a href="#0-3-0">0.3.0</a><a href="#0-2-0">0.2.0</a><a href="#0-1-0">0.1.0</a></nav>
 </div></header>
 <main class="wrap">
   <div class="top">
@@ -51,7 +51,21 @@
     <p class="lead">Everything that has changed in blueherd, newest first, in plain words. What is built but not yet released is at the top.</p>
   </div>
 <section class="release coming" id="not-yet-released"><h2><span class="version">Coming next</span><span class="when">Built, not yet released</span></h2>
-<p>Nothing yet: everything built so far is in 0.15.7.</p>
+<p>Nothing yet: everything built so far is in 0.15.8.</p>
+</section>
+<section class="release" id="0-15-8"><h2><span class="version">0.15.8</span><span class="when">December 18, 2026</span></h2>
+<h3>New</h3>
+<ul>
+<li><strong>Project memory now knows what kind of thing it holds.</strong> Each entry has a kind: how we work, current goal, protected, decision, tried and rejected, fact, known problem, not yet checked, or not settled. The Memory box sorts entries by kind, and agents are told what to do with each: follow a decision, never retry what was rejected, not rely on what was never checked.</li>
+<li><strong>Protected entries.</strong> Mark something as protected and every agent working in the project is told not to change it without asking you first and getting a yes.</li>
+<li><strong>"They disagree: remember it" on Compare.</strong> When agents given the same job come to different answers, one button keeps the open question in the project's memory under "Not settled". Later agents are told it is open and to ask you, not to pick a side silently.</li>
+<li><strong>Out-of-date entries are pointed out.</strong> An entry that names a file no longer in the project says so in the Memory box. This is found by looking at the folder; no AI runs.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>When an AI suggests memory from past conversations, each suggestion now comes with a kind, which you can change before keeping it.</li>
+<li>Something remembered while working in a copy of a project (Compare, "own copy") is now kept in the project itself, not in the copy.</li>
+</ul>
 </section>
 <section class="release" id="0-15-7"><h2><span class="version">0.15.7</span><span class="when">December 18, 2026</span></h2>
 <h3>New</h3>
