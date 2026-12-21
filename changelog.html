@@ -42,7 +42,7 @@
 <body>
 <header><div class="wrap">
   <a class="brand" href="index.html"><img src="assets/heeler.svg" alt="">blueherd</a>
-  <nav aria-label="Releases"><a href="#not-yet-released">Coming next</a><a href="#0-15-21">0.15.21</a><a href="#0-15-20">0.15.20</a><a href="#0-15-19">0.15.19</a><a href="#0-15-18">0.15.18</a><a href="#0-15-17">0.15.17</a><a href="#0-15-16">0.15.16</a><a href="#0-15-15">0.15.15</a><a href="#0-15-14">0.15.14</a><a href="#0-15-13">0.15.13</a><a href="#0-15-12">0.15.12</a><a href="#0-15-11">0.15.11</a><a href="#0-15-10">0.15.10</a><a href="#0-15-9">0.15.9</a><a href="#0-15-8">0.15.8</a><a href="#0-15-7">0.15.7</a><a href="#0-15-6">0.15.6</a><a href="#0-15-5">0.15.5</a><a href="#0-15-4">0.15.4</a><a href="#0-15-3">0.15.3</a><a href="#0-15-2">0.15.2</a><a href="#0-15-1">0.15.1</a><a href="#0-15-0">0.15.0</a><a href="#0-14-0">0.14.0</a><a href="#0-13-0">0.13.0</a><a href="#0-12-0">0.12.0</a><a href="#0-11-0">0.11.0</a><a href="#0-10-0">0.10.0</a><a href="#0-9-0">0.9.0</a><a href="#0-8-0">0.8.0</a><a href="#0-7-0">0.7.0</a><a href="#0-6-0">0.6.0</a><a href="#0-5-1">0.5.1</a><a href="#0-5-0">0.5.0</a><a href="#0-4-0">0.4.0</a><a href="#0-3-0">0.3.0</a><a href="#0-2-0">0.2.0</a><a href="#0-1-0">0.1.0</a></nav>
+  <nav aria-label="Releases"><a href="#not-yet-released">Coming next</a><a href="#0-15-22">0.15.22</a><a href="#0-15-21">0.15.21</a><a href="#0-15-20">0.15.20</a><a href="#0-15-19">0.15.19</a><a href="#0-15-18">0.15.18</a><a href="#0-15-17">0.15.17</a><a href="#0-15-16">0.15.16</a><a href="#0-15-15">0.15.15</a><a href="#0-15-14">0.15.14</a><a href="#0-15-13">0.15.13</a><a href="#0-15-12">0.15.12</a><a href="#0-15-11">0.15.11</a><a href="#0-15-10">0.15.10</a><a href="#0-15-9">0.15.9</a><a href="#0-15-8">0.15.8</a><a href="#0-15-7">0.15.7</a><a href="#0-15-6">0.15.6</a><a href="#0-15-5">0.15.5</a><a href="#0-15-4">0.15.4</a><a href="#0-15-3">0.15.3</a><a href="#0-15-2">0.15.2</a><a href="#0-15-1">0.15.1</a><a href="#0-15-0">0.15.0</a><a href="#0-14-0">0.14.0</a><a href="#0-13-0">0.13.0</a><a href="#0-12-0">0.12.0</a><a href="#0-11-0">0.11.0</a><a href="#0-10-0">0.10.0</a><a href="#0-9-0">0.9.0</a><a href="#0-8-0">0.8.0</a><a href="#0-7-0">0.7.0</a><a href="#0-6-0">0.6.0</a><a href="#0-5-1">0.5.1</a><a href="#0-5-0">0.5.0</a><a href="#0-4-0">0.4.0</a><a href="#0-3-0">0.3.0</a><a href="#0-2-0">0.2.0</a><a href="#0-1-0">0.1.0</a></nav>
 </div></header>
 <main class="wrap">
   <div class="top">
@@ -51,7 +51,15 @@
     <p class="lead">Everything that has changed in blueherd, newest first, in plain words. What is built but not yet released is at the top.</p>
   </div>
 <section class="release coming" id="not-yet-released"><h2><span class="version">Coming next</span><span class="when">Built, not yet released</span></h2>
-<p>Nothing yet: everything built so far is in 0.15.21.</p>
+<p>Nothing yet: everything built so far is in 0.15.22.</p>
+</section>
+<section class="release" id="0-15-22"><h2><span class="version">0.15.22</span><span class="when">December 21, 2026</span></h2>
+<h3>New</h3>
+<ul>
+<li><strong>A GitHub connector.</strong> Settings has a new <strong>GitHub</strong> page. Connect your account once, with a short code that GitHub gives you and its page in your browser: no terminal and no token to paste. Every agent in blueherd then uses the same connection, and is told so, which ends agents asking you to "connect GitHub" or sign in again.</li>
+<li><strong>You choose what agents may do with it</strong>, action by action: read, update repositories, create repositories, issues and pull requests, and releases. Each can be set to "without asking", "ask me each time" or "never". Deleting or renaming a repository and changing who has access start at "never" and can never be set to "without asking". blueherd holds agents to these when a command asks to run. A forced push always asks.</li>
+<li>The connector is off until you switch it on. The sign-in itself stays in your computer's keychain, where GitHub's own program keeps it; blueherd does not read or store it.</li>
+</ul>
 </section>
 <section class="release" id="0-15-21"><h2><span class="version">0.15.21</span><span class="when">December 21, 2026</span></h2>
 <h3>New</h3>
